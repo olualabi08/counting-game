@@ -1,0 +1,39 @@
+num = 0
+while num < 14:
+    print ("\nplayer 1 turn")
+    play1 = int(input("how many numbers "))
+    if play1 == 1 :
+        num = num + 1
+        print("current value is ", num)
+    elif play1 == 2:
+        num = num + 2
+        print("current value is ", num)
+    elif play1 == 3:
+        num = num + 3
+        print("current value is ", num)
+    else:
+        print("current value is ", num)
+    
+    if num > 14:
+        print("player 1 has lost")
+    else:
+        print ("\nplayer 2 turn")
+        play2 = int(input("how many numbers "))
+        if play2 == 1 :
+            num = num + 1
+            print("current value is ", num)
+        elif play2 == 2:
+            num = num + 2
+            print("current value is ", num)
+        elif play2 == 3:
+            num = num + 3
+            print("current value is ", num)
+        else:
+            print("")
+        
+    if num > 14:
+        print("player 2 has lost")
+    else:
+        print("")
+            
+    
